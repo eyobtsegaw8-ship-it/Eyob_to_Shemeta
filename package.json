@@ -1,0 +1,23 @@
+{
+  "name": "eyob_to_shemeta",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/eyobtsegaw8-ship-it/Eyob_to_Shemeta#readme",
+  "bugs": {
+    "url": "https://github.com/eyobtsegaw8-ship-it/Eyob_to_Shemeta/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eyobtsegaw8-ship-it/Eyob_to_Shemeta.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "A.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
